@@ -6,6 +6,7 @@ The AI-Powered Movie Recommendation System is a web application that provides pe
 The recommendation engine is built using the Surprise library with the SVD (Singular Value Decomposition) algorithm and is trained on the MovieLens Latest Small dataset. Movie details such as posters, release year, plot, and IMDb ratings are retrieved using the OMDb API.
 
 Features
+
 User Registration and Login
 Secure Session Management
 Movie Search by Title
@@ -39,6 +40,7 @@ MovieLens Latest Small Dataset
 
 
 Project Structure
+
 Movie-Recommendation-System
 │
 ├── app.py
@@ -58,6 +60,7 @@ Movie-Recommendation-System
 
 
 How It Works
+
 Users register and log in.
 Users search for a movie by title.
 Movie information is retrieved from the OMDb API.
