@@ -35,6 +35,9 @@ API
 OMDb API
 Dataset
 MovieLens Latest Small Dataset
+
+
+
 Project Structure
 Movie-Recommendation-System
 │
@@ -52,21 +55,12 @@ Movie-Recommendation-System
 ├── templates/
 ├── requirements.txt
 └── README.md
+
+
 How It Works
 Users register and log in.
 Users search for a movie by title.
 Movie information is retrieved from the OMDb API.
 The recommendation engine predicts personalized movie recommendations using the SVD algorithm.
 Users can browse recommendations and save movies to their favorites.
-Future Enhancements
-MongoDB Database Integration
-Personalized Recommendations Based on User History
-Similar Movie Recommendations
-Trending Movies
-Top Rated Movies
-Watchlist Feature
-Movie Reviews and Ratings
-Responsive Mobile Design
-License
 
-This project is developed for educational purposes and personal learning.
